@@ -1,0 +1,6 @@
+P1 E2 E4
+P2 F7 F5
+P1 E4 F5
+P2 G7 G5
+P1 D1 H5
+P2 end
